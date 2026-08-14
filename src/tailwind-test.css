@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: rgb(63, 10, 154) !important;
+}
+
+h1 {
+  color: white !important;
+  font-size: 60px !important;
+  text-align: center !important;
+  margin-top: 200px !important;
+}
